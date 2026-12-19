@@ -31,11 +31,11 @@ Free &nbsp;·&nbsp; No account &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; Open 
 
 The Windows clipboard holds one item at a time. Filling in a form from a chat, an email and a spreadsheet means copying one value, switching to the form, pasting, switching back, and doing it all again for every field.
 
-QPaste adds a first-in, first-out queue on top of the clipboard. Turn on Queue Mode, copy everything you need in one pass, then paste it all in one pass. Each `Ctrl+V` pastes the oldest item still in the queue.
+QPaste adds a first-in, first-out queue on top of the clipboard. Copy everything you need in one pass, then paste it all in one pass. Each `Ctrl+V` pastes the oldest item still in the queue.
 
 ## How It Works
 
-1. **Press `F4`** to turn on Queue Mode. A small toast confirms `QPaste : ON`.
+1. **Start QPaste.** Queue Mode is already on. Press `F4` to turn it off or back on; a small toast confirms `QPaste : OFF` or `QPaste : ON`.
 2. **Copy as usual** with `Ctrl+C`, from any app. Each copy joins the back of the queue, and a counter shows how many items are waiting.
 3. **Paste in order** with `Ctrl+V`. Items come out in the order you copied them, and the counter rolls down as you go.
 
