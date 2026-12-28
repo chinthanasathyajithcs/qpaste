@@ -1,184 +1,119 @@
 <div align="center">
 
-<img src="assets/icon.png" alt="QPaste logo" width="120" height="120" />
+<img src="docs/readme/logo.svg" alt="QPaste logo" width="80">
 
-# QPaste
+# QPaste: a clipboard queue for Windows
 
-**Copy continuously. Paste sequentially.**
+Copy several things in a row with <kbd>Ctrl+C</kbd>. Each <kbd>Ctrl+V</kbd> then pastes the oldest one still waiting.
 
-A clipboard queue for Windows. Copy several things in a row, then paste them back in the same order, without switching windows for every item.
+<a href="https://github.com/chinthanasathyajithcs/qpaste/releases/latest"><img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-a5d8ff?style=flat&amp;labelColor=30353d&amp;color=a5d8ff&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTEgMWg2LjV2Ni41MDBIMXpNOC41MDAgMUgxNXY2LjUwMEg4LjUwMHpNMSA4LjUwMGg2LjUwMFYxNUgxek04LjUwMCA4LjUwMEgxNVYxNUg4LjUwMHoiLz48L3N2Zz4%3D" alt="Platform: Windows 10 and 11" height="28"></a>
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.11%2B-bac8ff?style=flat&amp;labelColor=30353d&amp;color=bac8ff&amp;logo=python&amp;logoColor=ffffff" alt="Python 3.11 or newer" height="28"></a>
+<a href="https://github.com/chinthanasathyajithcs/qpaste/releases/latest"><img src="https://img.shields.io/github/v/release/chinthanasathyajithcs/qpaste?style=flat&amp;labelColor=30353d&amp;color=fcc2d7&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIgMmg2bDYgNi02IDYtNi02eiIvPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIxLjIiIGZpbGw9IiMzMDM1M2QiLz48L3N2Zz4%3D&amp;label=release" alt="Latest release" height="28"></a>
+<br>
+<a href="https://github.com/chinthanasathyajithcs/qpaste/releases"><img src="https://img.shields.io/github/downloads/chinthanasathyajithcs/qpaste/total?style=flat&amp;labelColor=30353d&amp;color=96f2d7&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTcgMWgydjdoM2wtNCA0LTQtNGgzek0yIDEzaDEydjJIMnoiLz48L3N2Zz4%3D&amp;label=downloads" alt="Total downloads" height="28"></a>
+<a href="src/tests"><img src="https://img.shields.io/badge/tests-336%20passed-b2f2bb?style=flat&amp;labelColor=30353d&amp;color=b2f2bb&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTIgOC41MDBsNCA0IDgtOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNjAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4%3D" alt="Tests: 336 passed" height="28"></a>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/chinthanasathyajithcs/qpaste?style=flat&amp;labelColor=30353d&amp;color=d0bfff&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTggMWw2IDJ2NWMwIDQtMyA2LTYgNy0zLTEtNi0zLTYtN1YzeiIvPjwvc3ZnPg%3D%3D&amp;label=license" alt="MIT license" height="28"></a>
 
-[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/chinthanasathyajithcs/qpaste)
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Release](https://img.shields.io/badge/Release-v1.2.0-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/chinthanasathyajithcs/qpaste/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/chinthanasathyajithcs/qpaste/total?style=flat-square&logo=github&color=blue)](https://github.com/chinthanasathyajithcs/qpaste/releases)
-[![Tests](https://img.shields.io/badge/Tests-336%20Passed-10B981?style=flat-square)](src/tests)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](LICENSE)
-
-[**Download**](https://github.com/chinthanasathyajithcs/qpaste/releases/latest) &nbsp;·&nbsp; [**What's New**](#whats-new-in-v120) &nbsp;·&nbsp; [**Report a Bug**](https://github.com/chinthanasathyajithcs/qpaste/issues) &nbsp;·&nbsp; [**Support**](https://ko-fi.com/chinthanasathyajith)
-
-<br />
-
-https://github.com/user-attachments/assets/17b08c0d-9150-4a40-9a42-fcbbfdd1282c
-
-Free &nbsp;·&nbsp; No account &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; Open source
+[**Download**](https://github.com/chinthanasathyajithcs/qpaste/releases/latest) &nbsp;·&nbsp; [**What's New**](https://github.com/chinthanasathyajithcs/qpaste/releases/latest) &nbsp;·&nbsp; [**Report a Bug**](https://github.com/chinthanasathyajithcs/qpaste/issues) &nbsp;·&nbsp; [**Support**](https://ko-fi.com/chinthanasathyajith)
 
 </div>
 
----
+<p>
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="docs/readme/score-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/score-dark.svg">
+  <img src="docs/readme/score-light.svg" alt="Two rows of keys: an email above, a form below. Without QPaste you press C, V, C, V, C, V and switch windows five times. With QPaste you press C, C, C, then V, V, V and switch once. Copy continuously. Paste sequentially." width="100%">
+</picture>
+</p>
 
-## Why QPaste
+Free and open source, for Windows 10 and 11. No account needed, and it works offline. There is more on the [product page](https://chinthanasathyajith.dev/products/qpaste).
 
-The Windows clipboard holds one item at a time. Filling in a form from a chat, an email and a spreadsheet means copying one value, switching to the form, pasting, switching back, and doing it all again for every field.
+## How it works
 
-QPaste adds a first-in, first-out queue on top of the clipboard. Copy everything you need in one pass, then paste it all in one pass. Each `Ctrl+V` pastes the oldest item still in the queue.
+Say an email has a name, an address and an order number, and you need all three in a form. The Windows clipboard keeps only your last copy, so you copy, switch, paste, switch back, and start again. Three values take five window switches.
 
-## How It Works
+With QPaste you copy all three, switch once, and paste all three. They come out in the order you copied them.
 
-1. **Start QPaste.** Queue Mode is already on. Press `F4` to turn it off or back on; a small toast confirms `QPaste : OFF` or `QPaste : ON`.
-2. **Copy as usual** with `Ctrl+C`, from any app. Each copy joins the back of the queue, and a counter shows how many items are waiting.
-3. **Paste in order** with `Ctrl+V`. Items come out in the order you copied them, and the counter rolls down as you go.
+<img src="docs/readme/counter.svg" alt="The QPaste counter: a small dark box with the number of items waiting" width="70" height="50" align="right">
 
-When the queue is empty, or Queue Mode is off, `Ctrl+V` behaves exactly like normal Windows paste. QPaste lives in the system tray and never takes focus away from the window you are working in.
+This counter is most of what you will see. It appears for a moment in the corner of the screen, at about this size, each time you copy or paste. It goes up as you copy and down as you paste, and it never takes focus from the window you are working in.
 
----
+- Queue Mode is on when QPaste starts. <kbd>F4</kbd> turns it off and on.
+- When the queue is empty, or Queue Mode is off, <kbd>Ctrl+V</kbd> is a normal paste.
 
-## What's New in v1.2.0
+### The one-minute tour
 
-### Works on any keyboard layout
-Queue paste and custom hotkeys now match keys by their physical position, not by the character they type. They work the same on Russian, French (AZERTY), German (QWERTZ) and other non-US layouts. Settings also warns you when a `Ctrl+Alt` combo could clash with AltGr typing on layouts such as German or Polish.
+https://github.com/user-attachments/assets/17b08c0d-9150-4a40-9a42-fcbbfdd1282c
 
-### Assign any key combo
-Click **Record** next to a shortcut in Settings and press the keys you want. The combo shows up as key caps while you press it, and it is saved only once it is complete and valid. Reserved combos (`Ctrl+C`, `Ctrl+V`, `Alt+F4`, `Alt+Tab`, ...), duplicates and bare letters are rejected with a clear message. The new shortcut works immediately, with no restart.
+## The two windows
 
-### Animated queue counter
-The count toast now rolls up as you copy and down as you paste, so you always know how many items are left.
+<img src="docs/readme/queue-inspector.svg" alt="Drawing of the Queue Inspector, listing Sarah Mitchell, sarah@northwind.co and Order #48213, with Delete, Clear All and Close buttons" width="412"> <img src="docs/readme/quick-notepad.svg" alt="Drawing of Quick Notepad, a small dark window with a short list of notes" width="412">
 
-### Quick Notepad improvements
-Resize the notepad from its corner grip, zoom the text with `Ctrl` + `+` / `-` / `0` or `Ctrl` + mouse wheel, and enjoy a scrollbar that matches the dark theme. Size and zoom are remembered between sessions.
+**Queue Inspector** shows what is waiting. Delete one item or clear them all. Open it from the QPaste icon in the system tray.
 
-<details>
-<summary><b>Earlier releases</b></summary>
+**Quick Notepad** floats over any window. Press <kbd>F3</kbd> to show or hide it. It saves as you type.
 
-#### v1.1.0
-- **Customizable hotkeys:** remap `F4`, `Shift+F4` and `F3` from the Settings tab. Changes apply live.
-- **Quick Notepad (`F3`):** a frameless, dark scratchpad that floats over any window. It saves on every keystroke, persists across reboots and closes with `Esc`.
-- **Office copy debounce:** a 200 ms filter removes duplicate items when copying formatted text in Word and Excel.
-- **Activity-based auto-clear:** the queue only expires after real inactivity, never while you are copying or pasting.
-- **Settings tab:** hotkeys, auto-clear options and a one-click reset to defaults.
+<sub>These are drawings of the app, not screenshots.</sub>
 
-</details>
+## Shortcuts
 
----
-
-## Features
-
-| Feature | Details |
+| Keys | What they do |
 |---|---|
-| **Sequential queue** | Thread-safe FIFO queue that holds up to 25 copied items |
-| **Count toast** | A small overlay shows the queue status and count without stealing focus |
-| **Quick Notepad** | Floating scratchpad on `F3`, with zoom, resize and auto-save |
-| **Queue Inspector** | Review queued items, delete one, or clear them all |
-| **Custom shortcuts** | Record your own key combos for every action |
-| **Any keyboard layout** | Works the same on non-US layouts |
-| **Auto-clear** | Optionally empty the queue after a period of inactivity |
-| **Start with Windows** | Optional silent start on boot |
-| **Single instance** | A named mutex prevents duplicate copies from fighting over hotkeys |
-| **Clipboard lock handling** | Automatic retries when another app is holding the clipboard |
-| **Private by design** | Everything runs locally. No account, no network access |
+| <kbd>Ctrl+C</kbd> | Copy, and add the text to the queue |
+| <kbd>Ctrl+V</kbd> | Paste the oldest item waiting |
+| <kbd>F4</kbd> | Turn Queue Mode off or on |
+| <kbd>Shift+F4</kbd> | Clear the queue |
+| <kbd>F3</kbd> | Show or hide Quick Notepad |
 
-## Keyboard Shortcuts
+To change the last three, open the Queue Inspector, go to **Settings** and click **Record**. Shortcuts work on any keyboard layout.
 
-| Shortcut | Action | Customizable |
-|---|---|:---:|
-| `F4` | Turn Queue Mode on or off | Yes |
-| `Shift + F4` | Clear the queue | Yes |
-| `F3` | Show or hide the Quick Notepad | Yes |
-| `Ctrl + C` | Copy (added to the queue while Queue Mode is on) | No |
-| `Ctrl + V` | Paste the next queued item (normal paste when the queue is empty) | No |
+## Good to know
 
-To change a shortcut, open the Queue Inspector from the tray icon, go to **Settings**, click **Record** on a row and press your combo. `Esc` cancels, the reset button restores that row, and **Reset Defaults** restores them all.
+- **Text only, up to 25 items.** If you copy a 26th, the oldest one is dropped. The queue is kept in memory, so it is empty again after you close QPaste.
+- **Screenshots need <kbd>F4</kbd> first.** While items are waiting, pasting a screenshot pastes the next queued text instead, and the screenshot is lost from the clipboard. Turn Queue Mode off before you paste an image. This is a known problem, tracked in [issue #11](https://github.com/chinthanasathyajithcs/qpaste/issues/11).
+- **Passwords join the queue too.** Anything you copy as text while Queue Mode is on is queued. Turn it off first if you would rather it wasn't.
 
----
+## Privacy
 
-## Installation
+QPaste has no account, no telemetry and no network access. Queued text is never written to a file. Quick Notepad text and your settings are saved on your PC without encryption, so keep passwords out of the notepad. The [privacy policy](PRIVACY.md) covers the details.
 
-Download from the [latest release](https://github.com/chinthanasathyajithcs/qpaste/releases/latest):
+## Install
 
-- **`QPaste_Setup_v1.2.0.exe`** (recommended): installs to `%LocalAppData%\Programs\QPaste` with Start Menu shortcuts, an optional start-with-Windows setting and an uninstaller.
-- **`QPaste.exe`**: a portable single executable. No installation needed.
+Both versions are on the [latest release](https://github.com/chinthanasathyajithcs/qpaste/releases/latest) page and run on Windows 10 and 11.
 
-Requires Windows 10 or 11.
+- **Installer (recommended):** the file that starts with `QPaste_Setup`. It adds a Start menu entry and an uninstaller, and starts QPaste with Windows unless you untick that option.
+- **Portable:** [`QPaste.exe`](https://github.com/chinthanasathyajithcs/qpaste/releases/latest/download/QPaste.exe), a single file with nothing to install.
 
-## Building from Source
+## Build from source
 
-**Prerequisites:** Python 3.11+, Windows 10/11, plus PyInstaller and Inno Setup 6 if you want to build the executable and installer.
+You need Windows 10 or 11 and Python 3.11 or newer.
 
 ```powershell
 git clone https://github.com/chinthanasathyajithcs/qpaste.git
 cd qpaste
-
 python -m venv src\.venv
 .\src\.venv\Scripts\Activate.ps1
 pip install -r src\requirements.txt
 
-# Run the app
-python src\main.py
-
-# Run the test suite
-python -m pytest
+python src\main.py     # run the app
+python -m pytest       # run the tests
 ```
 
-```powershell
-# Portable executable -> dist\QPaste.exe
-python -m PyInstaller qpaste.spec
+To package it, install PyInstaller and Inno Setup 6. The first command writes `dist\QPaste.exe`, the second writes the installer to `installer\Output`.
 
-# Installer -> installer\Output\QPaste_Setup_v1.2.0.exe
+```powershell
+python -m PyInstaller qpaste.spec
 ISCC.exe installer\qpaste_setup.iss
 ```
 
-## Project Structure
-
-```
-qpaste/
-├── assets/                  App icon and demo media
-├── docs/                    Product requirements
-├── installer/               Inno Setup script
-├── src/
-│   ├── core/
-│   │   ├── clipboard_queue.py   Thread-safe FIFO queue with idle tracking
-│   │   ├── config.py            Persistent JSON settings
-│   │   ├── hotkey_parser.py     Hotkey parsing and layout-independent matching
-│   │   ├── hotkey_rules.py      Hotkey validation (reserved, duplicate and AltGr rules)
-│   │   ├── listener.py          Keyboard hooks, debounce and clipboard listener
-│   │   ├── single_instance.py   Win32 named mutex
-│   │   ├── startup.py           Start-with-Windows registry entry
-│   │   └── state.py             Queue Mode state
-│   ├── ui/
-│   │   ├── dark_scrollbar.py    Scrollbar that matches the dark theme
-│   │   ├── hotkey_recorder.py   Press-to-record shortcut field
-│   │   ├── inspector.py         Queue Inspector window
-│   │   ├── notepad.py           Quick Notepad overlay
-│   │   ├── settings_tab.py      Hotkey and auto-clear settings
-│   │   └── toast.py             Focus-free toast overlay
-│   ├── tests/                   336 unit and integration tests
-│   └── main.py                  Entry point and tray icon
-└── qpaste.spec              PyInstaller build spec
-```
+The queue and keyboard handling are in `src/core`, the windows in `src/ui` and the tests in `src/tests`.
 
 ## Contributing
 
-Bug reports and pull requests are welcome. Issues labelled [good first issue](https://github.com/chinthanasathyajithcs/qpaste/labels/good%20first%20issue) are a good place to start. If you use a non-US keyboard layout, reports on how QPaste behaves with it are especially helpful.
+Bug reports and pull requests are welcome. The [open issues](https://github.com/chinthanasathyajithcs/qpaste/issues) are a good place to start. If you use a non-US keyboard layout, reports on how QPaste behaves with it are especially helpful.
 
-## Support
+## Support and license
 
-QPaste is free and always will be. If it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/chinthanasathyajith).
+QPaste is free. If it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/chinthanasathyajith).
 
-## License
-
-[MIT](LICENSE) © 2026 ChinthanaSathyajith
-
-<div align="center">
-<br />
-<sub>If QPaste saves you some tab-switching, consider giving it a star.</sub>
-</div>
+Released under the [MIT license](LICENSE).
