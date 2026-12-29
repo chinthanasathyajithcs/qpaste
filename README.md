@@ -16,6 +16,8 @@ Copy several things in a row with <kbd>Ctrl+C</kbd>. Each <kbd>Ctrl+V</kbd> then
 
 [**Download**](https://github.com/chinthanasathyajithcs/qpaste/releases/latest) &nbsp;·&nbsp; [**What's New**](https://github.com/chinthanasathyajithcs/qpaste/releases/latest) &nbsp;·&nbsp; [**Report a Bug**](https://github.com/chinthanasathyajithcs/qpaste/issues) &nbsp;·&nbsp; [**Support**](https://ko-fi.com/chinthanasathyajith)
 
+Now on winget: `winget install qpaste` &nbsp;·&nbsp; [Checked by Microsoft](https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/ChinthanaSathyajith/QPaste)
+
 </div>
 
 <p>
@@ -78,6 +80,18 @@ To change the last three, open the Queue Inspector, go to **Settings** and click
 QPaste has no account, no telemetry and no network access. Queued text is never written to a file. Quick Notepad text and your settings are saved on your PC without encryption, so keep passwords out of the notepad. The [privacy policy](PRIVACY.md) covers the details.
 
 ## Install
+
+### With winget
+
+```powershell
+winget install qpaste
+```
+
+Then open QPaste from the Start menu. After that it starts with Windows.
+
+[winget](https://learn.microsoft.com/windows/package-manager/winget/) is Microsoft's package manager, and it comes with Windows 11 and recent versions of Windows 10. Microsoft checks each version for malware before listing it. You can read [QPaste's listing](https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/ChinthanaSathyajith/QPaste) yourself.
+
+### Or download it
 
 Both versions are on the [latest release](https://github.com/chinthanasathyajithcs/qpaste/releases/latest) page and run on Windows 10 and 11.
 
